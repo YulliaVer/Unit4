@@ -1,0 +1,141 @@
+2026-04-27 09:33:51,900 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-04-27 09:33:56,228 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-04-27 09:34:01,738 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-04-27 09:34:07,405 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-04-27 09:34:37,461 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-04-27 09:35:12,874 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-04-27 09:49:47,833 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-04-27 09:49:50,274 - INFO - ACTION | user='developer' role='developer' action='manage_users'
+2026-04-27 09:50:14,980 - INFO - USER REGISTERED | user='kate.s' role='student'
+2026-05-18 09:23:53,080 - ERROR - LOAD FAILED | 
+2026-05-18 09:26:58,258 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-18 09:27:01,441 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-18 09:28:52,560 - ERROR - LOAD FAILED | 
+2026-05-18 09:29:01,113 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-18 09:29:11,576 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-18 09:30:48,932 - ERROR - LOAD FAILED | 
+2026-05-18 09:32:01,677 - ERROR - LOAD FAILED | 
+2026-05-18 09:32:10,881 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-18 09:32:30,782 - ERROR - LOAD FAILED | 
+2026-05-18 09:32:41,310 - WARNING - LOGIN FAILED | user='developer'
+2026-05-18 09:38:45,989 - ERROR - LOAD FAILED | 
+2026-05-18 09:38:56,066 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-18 09:51:20,152 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-18 09:51:26,287 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-18 09:51:34,842 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-18 09:51:39,768 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-18 09:51:56,966 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-18 11:49:13,295 - INFO - ACTION | user='developer' role='developer' action='manage_users'
+2026-05-18 11:49:45,566 - INFO - USER REGISTERED | user='dev1' role='developer'
+2026-05-18 11:49:54,971 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 09:23:42,444 - ERROR - LOAD FAILED | 
+2026-05-19 09:27:08,193 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 09:27:15,310 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-19 09:27:27,077 - INFO - ACTION | user='developer' role='developer' action='view_scores'
+2026-05-19 09:27:31,811 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 09:27:41,577 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 09:28:07,212 - INFO - DATA SAVED | file encrypted successfully
+2026-05-19 09:41:26,205 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 09:41:38,624 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 09:41:44,769 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 09:43:51,272 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 09:51:49,842 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 09:52:04,980 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 09:52:11,682 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 09:55:36,648 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 09:55:47,627 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 09:55:50,373 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 09:57:40,404 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 09:57:50,116 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 09:57:51,664 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 09:58:28,555 - INFO - DATA SAVED | file encrypted successfully
+2026-05-19 09:58:38,320 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 09:58:52,412 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 09:59:08,852 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 10:01:40,805 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 10:01:49,198 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 10:01:55,416 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 13:05:15,184 - INFO - DATA LOADED | file decrypted successfully
+2026-05-19 13:05:25,263 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-05-19 13:05:52,423 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 14:18:10,229 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-05-19 14:18:16,566 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:18:35,090 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:18:42,064 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:18:47,253 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:18:54,056 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:20:09,748 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:20:22,298 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:20:26,216 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-19 14:20:35,821 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-05-20 10:47:08,276 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:00:11,934 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 10:00:21,194 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:00:23,280 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:11:52,586 - ERROR - LOAD FAILED | 
+2026-06-01 10:11:59,838 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:12:01,484 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:14:01,605 - ERROR - LOAD FAILED | 
+2026-06-01 10:15:04,395 - ERROR - LOAD FAILED | 
+2026-06-01 10:15:10,050 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:15:47,317 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:26:34,420 - ERROR - LOAD FAILED | 
+2026-06-01 10:26:40,317 - WARNING - LOGIN FAILED | user='developer'
+2026-06-01 10:26:46,215 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:26:47,618 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:28:22,055 - ERROR - LOAD FAILED | 
+2026-06-01 10:28:37,678 - ERROR - LOAD FAILED | 
+2026-06-01 10:28:52,180 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:28:53,335 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:29:34,534 - ERROR - LOAD FAILED | 
+2026-06-01 10:29:39,932 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:29:41,313 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:30:34,036 - ERROR - LOAD FAILED | 
+2026-06-01 10:30:40,348 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:30:41,542 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:31:40,867 - ERROR - LOAD FAILED | 
+2026-06-01 10:31:46,634 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:31:47,990 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:38:30,825 - ERROR - LOAD FAILED | 
+2026-06-01 10:39:11,138 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:39:12,583 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:39:28,380 - INFO - DATA SAVED | file encrypted successfully
+2026-06-01 10:40:42,996 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 10:40:50,636 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 10:40:52,016 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 10:45:22,166 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:11:35,298 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:11:41,931 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 11:11:48,006 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 11:20:36,052 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:20:41,809 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 11:20:45,100 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 11:29:54,952 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:30:06,332 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 11:30:08,883 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 11:30:50,042 - INFO - DATA SAVED | file encrypted successfully
+2026-06-01 11:31:08,184 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:31:09,969 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:31:22,302 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 11:33:02,782 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 11:34:08,465 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 11:34:13,383 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 11:34:16,109 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 15:54:38,984 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 15:54:45,350 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 15:54:51,861 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-06-01 15:55:03,670 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 15:55:19,293 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 15:55:28,030 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 15:55:31,304 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 15:55:45,903 - INFO - DATA SAVED | file encrypted successfully
+2026-06-01 15:55:49,763 - INFO - ACTION | user='developer' role='developer' action='view_leaderboard'
+2026-06-01 15:56:20,284 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 15:56:24,408 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 15:58:25,836 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 15:58:34,266 - INFO - LOGIN SUCCESS | user='developer' role='developer'
+2026-06-01 15:59:29,470 - INFO - ACTION | user='developer' role='developer' action='manage_events'
+2026-06-01 15:59:49,830 - INFO - DATA LOADED | file decrypted successfully
+2026-06-01 16:00:20,071 - WARNING - LOGIN FAILED | user='developer'
+2026-06-01 16:00:25,644 - WARNING - LOGIN FAILED | user=''
+2026-06-01 16:00:32,111 - INFO - LOGIN SUCCESS | user='developer' role='developer'
